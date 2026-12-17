@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/card"
+    android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="18dp" android:paddingEnd="18dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/name" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:textColor="#FFF0F0EE" android:textSize="15sp" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:id="@+id/pct" android:layout_width="wrap_content" android:layout_height="22dp" android:adjustViewBounds="true" android:scaleType="fitStart" android:contentDescription="@null"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/saved" android:layout_width="wrap_content" android:layout_height="30dp" android:adjustViewBounds="true" android:scaleType="fitStart" android:contentDescription="@null" android:layout_marginTop="4dp"/>
+    <ImageView android:id="@+id/bar" android:layout_width="match_parent" android:layout_height="14dp"
+        android:layout_marginTop="6dp" android:scaleType="fitStart" android:contentDescription="@null"/>
+    <TextView android:id="@+id/left" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:textColor="#FF9A9DA2" android:textSize="12sp" android:maxLines="1"/>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/card"
+    android:gravity="center_vertical" android:paddingStart="18dp" android:paddingEnd="12dp">
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Storage"
+            android:textColor="#FF9A9DA2" android:textSize="13sp"/>
+        <ImageView android:id="@+id/stoBar" android:layout_width="match_parent" android:layout_height="12dp"
+            android:layout_marginTop="8dp" android:scaleType="fitStart" android:contentDescription="@null"/>
+        <ImageView android:id="@+id/stoTxt" android:layout_width="wrap_content" android:layout_height="22dp" android:adjustViewBounds="true" android:scaleType="fitStart" android:contentDescription="@null" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+    <View android:layout_width="16dp" android:layout_height="1dp"/>
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Memory"
+            android:textColor="#FF9A9DA2" android:textSize="13sp"/>
+        <ImageView android:id="@+id/memBar" android:layout_width="match_parent" android:layout_height="12dp"
+            android:layout_marginTop="8dp" android:scaleType="fitStart" android:contentDescription="@null"/>
+        <ImageView android:id="@+id/memTxt" android:layout_width="wrap_content" android:layout_height="22dp" android:adjustViewBounds="true" android:scaleType="fitStart" android:contentDescription="@null" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/clean" android:layout_width="52dp" android:layout_height="52dp" android:layout_marginStart="10dp"
+        android:src="@drawable/ic_settings_red" android:contentDescription="Device care"/>
+</LinearLayout>

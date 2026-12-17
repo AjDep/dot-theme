@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_vertical">
+    <LinearLayout android:id="@+id/search" android:layout_width="0dp" android:layout_weight="1" android:layout_height="52dp"
+        android:background="@drawable/pillcard" android:gravity="center_vertical" android:paddingStart="10dp">
+        <ImageView android:layout_width="38dp" android:layout_height="38dp" android:src="@drawable/ic_search_dark" android:contentDescription="@null"/>
+        <ImageView android:id="@+id/label" android:layout_width="wrap_content" android:layout_height="20dp" android:adjustViewBounds="true" android:scaleType="fitStart" android:contentDescription="@null" android:layout_marginStart="10dp"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/mic" android:layout_width="52dp" android:layout_height="52dp" android:layout_marginStart="8dp"
+        android:src="@drawable/ic_mic_red" android:contentDescription="Voice search"/>
+    <ImageView android:id="@+id/lens" android:layout_width="52dp" android:layout_height="52dp" android:layout_marginStart="8dp"
+        android:src="@drawable/ic_camera_dark" android:contentDescription="Camera search"/>
+</LinearLayout>

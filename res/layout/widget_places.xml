@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/card"
+    android:orientation="vertical" android:padding="12dp">
+    <LinearLayout android:id="@+id/search" android:layout_width="match_parent" android:layout_height="48dp"
+        android:background="@drawable/pill" android:gravity="center_vertical" android:paddingStart="16dp">
+        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/ic_maps_red" android:contentDescription="@null"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp"
+            android:text="Search Maps" android:textColor="#FFF0F0EE" android:textSize="15sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="10dp">
+        <LinearLayout android:id="@+id/home" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:background="@drawable/tile" android:orientation="vertical" android:gravity="center" android:layout_marginEnd="5dp">
+            <ImageView android:id="@+id/homeImg" android:layout_width="wrap_content" android:layout_height="24dp" android:adjustViewBounds="true" android:scaleType="fitStart" android:contentDescription="@null"/>
+            <TextView android:id="@+id/homeSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FF9A9DA2" android:textSize="11sp" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/work" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:background="@drawable/tile" android:orientation="vertical" android:gravity="center" android:layout_marginStart="5dp">
+            <ImageView android:id="@+id/workImg" android:layout_width="wrap_content" android:layout_height="24dp" android:adjustViewBounds="true" android:scaleType="fitStart" android:contentDescription="@null"/>
+            <TextView android:id="@+id/workSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FF9A9DA2" android:textSize="11sp" android:maxLines="1"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

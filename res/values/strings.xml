@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Dot icon</string>
+    <string name="w_clock">Dot clock</string>
+    <string name="w_goal">Dot savings goal</string>
+    <string name="w_screen">Dot screen time</string>
+    <string name="w_tasks">Dot tasks</string>
+    <string name="w_places">Dot places</string>
+    <string name="w_device">Dot storage and memory</string>
+    <string name="w_search">Dot search bar</string>
+</resources>
