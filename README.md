@@ -12,7 +12,7 @@ A small Android app that gives your home screen a retro dot-matrix look: round d
 
 ## Install
 
-1. Download `DotTheme.apk` from the [Releases](../../releases) page on your phone.
+1. On your phone, download [DotTheme.apk](https://github.com/AjDep/dot-theme/raw/main/download/DotTheme.apk).
 2. Open it. If asked, allow installing apps from that source.
 3. Google Play Protect may warn that the app is from an unknown developer, because it isn't on the Play Store. Tap **More details › Install anyway**.
 4. Open **Dot Theme**. Use the Icons, Widgets and Walls tabs.
